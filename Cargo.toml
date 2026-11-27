@@ -1,0 +1,9 @@
+[package]
+name = "paradigm_lab"
+version = "0.1.0"
+edition = "2021"
+description = "Adversarial prototypes & benchmarks for SBAC and BR-SSC"
+
+[profile.release]
+opt-level = 3
+lto = true
